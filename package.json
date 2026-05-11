@@ -16,6 +16,6 @@
     "three": "^0.179.1"
   },
   "devDependencies": {
-    "vite": "^7.1.2"
+    "vite": "^7.3.2"
   }
 }
